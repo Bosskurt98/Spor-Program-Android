@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Full-square solid #0D0D0F background (zero transparency, zero rounded outer corners) -->
+  <rect width="512" height="512" fill="#0D0D0F"/>
+
+  <!-- Centered with >15% safe-zone inset on all 4 edges for Android & iOS icon masks -->
+  <g transform="translate(256 256) scale(0.90) translate(-256 -274.5)">
+    <!-- Panda Ears -->
+    <circle cx="136" cy="148" r="56" fill="#0B0B0D" stroke="#3F3F46" stroke-width="6"/>
+    <circle cx="136" cy="148" r="28" fill="#2E2E36"/>
+    <circle cx="376" cy="148" r="56" fill="#0B0B0D" stroke="#3F3F46" stroke-width="6"/>
+    <circle cx="376" cy="148" r="28" fill="#2E2E36"/>
+
+    <!-- Panda Head -->
+    <ellipse cx="256" cy="264" rx="154" ry="138" fill="#FAFAFA"/>
+
+    <!-- Sporty Electric-Blue Headband -->
+    <path d="M110 218 C145 170 367 170 402 218 L407 244 C362 204 150 204 105 244 Z" fill="#3B82F6"/>
+    <path d="M113 226 C152 184 360 184 399 226" fill="none" stroke="#93C5FD" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Eye Patches -->
+    <ellipse cx="192" cy="274" rx="40" ry="33" transform="rotate(-18 192 274)" fill="#111113"/>
+    <ellipse cx="320" cy="274" rx="40" ry="33" transform="rotate(18 320 274)" fill="#111113"/>
+
+    <!-- Eyes & Shine -->
+    <circle cx="196" cy="272" r="14" fill="#FAFAFA"/>
+    <circle cx="199" cy="272" r="8" fill="#0D0D0F"/>
+    <circle cx="203" cy="268" r="3.5" fill="#FFFFFF"/>
+
+    <circle cx="316" cy="272" r="14" fill="#FAFAFA"/>
+    <circle cx="313" cy="272" r="8" fill="#0D0D0F"/>
+    <circle cx="317" cy="268" r="3.5" fill="#FFFFFF"/>
+
+    <!-- Soft Cheek Blushes -->
+    <ellipse cx="146" cy="316" rx="17" ry="9" fill="#3B82F6" opacity="0.22"/>
+    <ellipse cx="366" cy="316" rx="17" ry="9" fill="#3B82F6" opacity="0.22"/>
+
+    <!-- Nose & Confident Smile -->
+    <ellipse cx="256" cy="310" rx="20" ry="13" fill="#111113"/>
+    <path d="M234 334 Q256 352 278 334" fill="none" stroke="#111113" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Mini Athletic Barbell -->
+    <rect x="132" y="420" width="248" height="16" rx="8" fill="#E4E4E7"/>
+    <rect x="148" y="396" width="24" height="64" rx="9" fill="#3B82F6"/>
+    <rect x="340" y="396" width="24" height="64" rx="9" fill="#3B82F6"/>
+    <rect x="120" y="406" width="18" height="44" rx="7" fill="#60A5FA"/>
+    <rect x="374" y="406" width="18" height="44" rx="7" fill="#60A5FA"/>
+  </g>
+</svg>
