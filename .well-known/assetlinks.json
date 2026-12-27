@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.bosskurt98.twa",
+        "sha256_cert_fingerprints": ["D6:F9:03:CA:11:32:4A:5C:4F:EA:35:AB:8D:E4:EA:AA:45:E6:E6:02:C7:7E:4C:7C:30:6F:40:84:F9:7A:FE:A1"]
+      }
+    }]
